@@ -17,7 +17,7 @@
 ### About me
 
 - 🎓 B.Sc. Computer Science @ **McGill University**, graduating Dec 2027
-- 🏛️ Software Developer Intern @ **Transport Canada, Nexus AI team** — building the FastAPI broker that connects a Drupal front end to Azure AI Foundry agents
+- 🏛️ Software Developer Intern @ **Transport Canada, Nexus AI team** — building with Microsoft Azure 
 - 🔨 Currently building **LedgerPay**, a payments ledger API focused on idempotency and correctness under concurrency
 - 📈 Interested in backend systems, fintech, and making AI systems reliable in production
 - 🗣️ English · Mandarin · French (intermediate)
