@@ -18,7 +18,7 @@
 
 - 🎓 B.Sc. Computer Science @ **McGill University**, graduating Dec 2027
 - 🏛️ Software Developer Intern @ **Transport Canada, Nexus AI team** — building with Microsoft Azure 
-- 🔨 Currently building **Room Planner**, a 3D room layout tool that checks door swings, vents and walkable paths in real time, with Blender renders and AI photo edits
+- 🔨 Built **Room Planner**, a vibe-coded experiment in AI interior design that respects real dimensions — next: turning it into a reusable AI design workflow
 - 📈 Interested in backend systems, fintech, and making AI systems reliable in production
 - 🗣️ English · Mandarin · French (intermediate)
 
@@ -27,7 +27,7 @@
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**Analyst Review Model**](https://github.com/liobulio/analyst-review-model) | Quant research pipeline on post-analyst-recommendation drift — data lake, signals, backtests, Monte Carlo permutation test, 242 automated tests | Python · PostgreSQL · pandas · Parquet |
-| **Room Planner** *(in progress)* | 3D room planner with drag-and-drop furniture and live constraint checks (door swings, vent clearance, BFS walkability), plus Blender Cycles renders | JavaScript · three.js · Python · Blender |
+| **Room Planner** *(vibe-coded)* | AI interior design within real-world constraints: true-to-size 3D product models, live checks for door swings, vents and walkable paths, Blender renders and AI edits of real room photos | TypeScript · three.js · Blender · Gemini API |
 | [**MOTIF website**](https://github.com/liobulio/motif-site-2) | Bilingual (EN/FR) storefront with a scroll-driven product story and Shopify checkout — [live](https://liobulio.github.io/motif-site-2/) | HTML · CSS · JavaScript · Shopify |
 | [**WeChat sign-in bot**](https://github.com/liobulio/WeChat_bot_using_openclaw_plugin) | Group accountability bot that tracks daily reading and meditation streaks | Node.js |
 
