@@ -7,7 +7,6 @@
 </p>
 
 <p align="center">
-  <a href="https://hengkunz.com"><img src="https://img.shields.io/badge/Website-hengkunz.com-2F81F7?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/hengkunzhang"><img src="https://img.shields.io/badge/LinkedIn-hengkunzhang-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:zhk20042004@gmail.com"><img src="https://img.shields.io/badge/Email-zhk20042004%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -26,7 +25,7 @@
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**Analyst Review Model**](https://github.com/liobulio/analyst-review-model) | Quant research pipeline on post-analyst-recommendation drift — data lake, signals, backtests, Monte Carlo permutation test, 242 automated tests | Python · PostgreSQL · pandas · Parquet |
+| **StatArb Strategy Lab** *(vibe-coded)* | Mean-reversion pairs-trading research: cointegration screens over 12,000+ pairs, walk-forward backtests, and audits that caught false edges (a 0.90 Sharpe that was a 95-minute timestamp artifact) | Python · pandas · statsmodels |
 | **Room Planner** *(vibe-coded)* | AI interior design within real-world constraints: true-to-size 3D product models, live checks for door swings, vents and walkable paths, Blender renders and AI edits of real room photos | TypeScript · three.js · Blender · Gemini API |
 | [**MOTIF website**](https://github.com/liobulio/motif-site-2) | Bilingual (EN/FR) storefront with a scroll-driven product story and Shopify checkout — [live](https://liobulio.github.io/motif-site-2/) | HTML · CSS · JavaScript · Shopify |
 | [**WeChat sign-in bot**](https://github.com/liobulio/WeChat_bot_using_openclaw_plugin) | Group accountability bot that tracks daily reading and meditation streaks | Node.js |
